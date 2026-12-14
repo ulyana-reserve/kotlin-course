@@ -1,4 +1,4 @@
-package lessons.lesson18.homeworks
+package org.example.lessons.homeworks
 
 import org.example.lessons.lesson18.homework.equipments.ProgrammableEquipment
 import org.example.lessons.lesson18.homework.capabilities.Openable

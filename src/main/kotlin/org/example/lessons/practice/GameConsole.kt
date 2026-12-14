@@ -1,7 +1,5 @@
 package org.example.lessons.practice
 
-import java.lang.classfile.instruction.NewMultiArrayInstruction
-
 class GameConsole {
     fun startGame(gameName: String) {
         loadGame(gameName)

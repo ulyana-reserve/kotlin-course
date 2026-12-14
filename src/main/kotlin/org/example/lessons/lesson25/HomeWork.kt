@@ -1,4 +1,4 @@
-package lesson25
+package org.example.lessons.lesson25
 
 class HomeWork {
     // Задание 1. Создайте timeTracker: она принимает функцию, измеряет время её выполнения и возвращает результат в миллисекундах.

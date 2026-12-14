@@ -1,6 +1,6 @@
 package org.example.lessons.lesson18.homework.devices
 
-import lessons.lesson18.homeworks.AbstractTemperatureOpenableEquipment
+import org.example.lessons.homeworks.AbstractTemperatureOpenableEquipment
 import org.example.lessons.lesson18.homework.capabilities.Timable
 
 class Oven : AbstractTemperatureOpenableEquipment(), Timable {

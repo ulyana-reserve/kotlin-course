@@ -1,6 +1,7 @@
 package org.example.lessons.lesson20.homework
 
 import kotlin.math.absoluteValue
+import kotlin.text.iterator
 
 /*
 Определите функцию-расширение для массива чисел, которая не принимает аргументов

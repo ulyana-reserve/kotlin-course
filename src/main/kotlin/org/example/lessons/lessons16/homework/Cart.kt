@@ -1,5 +1,7 @@
 package org.example.lessons.lessons16.homework
 
+import kotlin.collections.iterator
+
 class ShoppingCart {
     private val items = mutableMapOf<Int, Int>()
 
